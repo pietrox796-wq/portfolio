@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paietro | Roblox Programmer</title>
+  <meta name="description" content="Portfolio of Paietro, a Roblox Studio game programmer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Figtree:wght@400;600&amp;family=JetBrains+Mono&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" th:href="@{/css/style.css}">
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="logo" href="#inicio">Paietro(BR)</a>
+    <nav><a href="#projetos">Projects</a><a href="#habilidades">Skills</a><a href="#contato">Contact</a></nav>
+  </header>
+
+  <main class="wrap">
+    <section id="inicio" class="hero">
+      <div>
+        <h1>I program games on <em>Roblox</em>.</h1>
+        <p class="lead">I'm Paietro. I've been writing Luau frequently for about 2 years, turning ideas into playable systems.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projetos">See my games</a>
+          <a class="btn" href="https://github.com/pietrox796-wq" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.youtube.com/@PaietroU" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <figure class="code" aria-label="Luau code snippet about Paietro">
+        <figcaption><i></i><i></i><i></i> Portfolio.server.luau</figcaption>
+<pre><b>local</b> Paietro = {
+    experience = <s>"2 years"</s>,
+    language = <s>"Luau"</s>,
+    games = <u>3</u>,
+}
+
+<b>print</b>(<s>"Welcome to my portfolio!"</s>)</pre>
+      </figure>
+    </section>
+
+    <section id="projetos">
+      <h2>My games</h2>
+      <article class="project" style="--c:#b69cff">
+        <div class="shot">
+          <span>Shadow Mystery<small>Image coming soon</small></span>
+          <!-- 16:9 image at img/shadow-mystery.png -->
+         <video src="video/shadow-mystery.mp4" th:src="@{/video/shadow-mystery.mp4}"
+       autoplay muted loop playsinline
+       aria-label="Gameplay of Shadow Mystery"
+       onerror="this.remove()"></video>
+        </div>
+        <div class="info">
+          <p class="genre">Mystery and PvP</p>
+          <h3>Shadow Mystery</h3>
+          <p class="desc">Someone in the match isn't who they seem. A round-based game in the style of Murder Mystery 2, where you have to find the threat in time.</p>
+          <ul class="tags"><li>Rounds</li><li>Multiplayer</li></ul>
+          <!-- Game link: uncomment and replace the ID
+          <a class="btn" href="https://www.roblox.com/games/ID_DO_JOGO" target="_blank" rel="noopener">Play on Roblox</a>
+          -->
+        </div>
+      </article>
+
+      <article class="project" style="--c:#ffc94d">
+        <div class="shot">
+          <span>Insect Swarm<small>Image coming soon</small></span>
+          <!-- 16:9 image at img/insect-swarm.png -->
+           <video src="video/insect-swarm.mp4" th:src="@{/video/insect-swarm.mp4}"
+       autoplay muted loop playsinline
+       aria-label="Gameplay of Insect Swarm"
+       onerror="this.remove()"></video>
+        </div>
+        <div class="info">
+          <p class="genre">Simulator</p>
+          <h3>Insect Swarm</h3>
+          <p class="desc">Build and evolve your own insect swarm. A simulator inspired by Bee Swarm Simulator.</p>
+          <ul class="tags"><li>Swarm</li><li>Progression</li></ul>
+          <!-- Game link: uncomment and replace the ID
+          <a class="btn" href="https://www.roblox.com/games/ID_DO_JOGO" target="_blank" rel="noopener">Play on Roblox</a>
+          -->
+        </div>
+      </article>
+
+      <article class="project" style="--c:#6ee7a0">
+        <div class="shot">
+          <span>Pet Ascension<small>Image coming soon</small></span>
+          <!-- 16:9 image at img/pet-ascension.png -->
+           <video src="video/pet-ascension.mp4" th:src="@{/video/pet-ascension.mp4}"
+       autoplay muted loop playsinline
+       aria-label="Gameplay of Pet Ascension"
+       onerror="this.remove()"></video>
+        </div>
+        <div class="info">
+          <p class="genre">Pet simulator</p>
+          <h3>Pet Ascension</h3>
+          <p class="desc">Collect pets, complete quests and keep pushing further on your journey.</p>
+          <ul class="tags"><li>Pets</li><li>Quests</li></ul>
+          <!-- Game link: uncomment and replace the ID
+          <a class="btn" href="https://www.roblox.com/games/ID_DO_JOGO" target="_blank" rel="noopener">Play on Roblox</a>
+          -->
+        </div>
+      </article>
+    </section>
+
+    <section id="habilidades">
+      <h2>What I can do</h2>
+      <div class="skills">
+        <div class="skill">
+          <div><h3>Programming</h3><p>The base of every system I write.</p></div>
+          <ul class="tags"><li>Luau</li><li>ModuleScripts</li><li>OOP</li><li>Client-server</li></ul>
+        </div>
+        <div class="skill">
+          <div><h3>Data and networking</h3><p>Saved progress and secure communication.</p></div>
+          <ul class="tags"><li>DataStore</li><li>RemoteEvents</li><li>RemoteFunctions</li><li>Server validation</li></ul>
+        </div>
+        <div class="skill">
+          <div><h3>Gameplay</h3><p>What keeps players coming back.</p></div>
+          <ul class="tags"><li>Rounds</li><li>Inventory</li><li>Pets</li><li>Quests</li><li>Economy</li></ul>
+        </div>
+        <div class="skill">
+          <div><h3>Interface</h3><p>Clear screens with motion.</p></div>
+          <ul class="tags"><li>Responsive UI</li><li>TweenService</li><li>Animations</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contact">
+      <h2>Let's make a game?</h2>
+      <p>Check out my code on GitHub and my videos on YouTube.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/pietrox796-wq" target="_blank" rel="noopener">pietrox796-wq on GitHub</a>
+        <a class="btn" href="https://www.youtube.com/@PaietroU" target="_blank" rel="noopener">PaietroU on YouTube</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">Made by Paietro</footer>
+</body>
+</html>
